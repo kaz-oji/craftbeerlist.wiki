@@ -1,4 +1,4 @@
-# 2024年GW Craftbeer plan
+# 札幌駅周辺の Craftbeer
 
 ## [HOP KOTAN](http://hopkotan.com/taproom/)
 ### 営業時間
