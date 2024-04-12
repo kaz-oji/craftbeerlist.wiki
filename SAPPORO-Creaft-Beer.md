@@ -33,3 +33,11 @@
 ### 営業時間
 * 15:00〜22:00
 * 12:00〜20:00(日曜)
+
+## [Streetlight Brewing](https://shop.streetlight.jp/)
+
+![Streetlight](https://shop.streetlight.jp/cdn/shop/files/streetlight_02_1800.jpg)
+
+### 営業時間
+* 月〜金　15:00〜21:00
+* 土日祝　12:00〜20:00
