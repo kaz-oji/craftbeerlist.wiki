@@ -27,6 +27,9 @@
 * 平日17:00 ～23:00（L.O.22:00）
 
 ## [TRANS BREWING BEER STAND](https://s.tabelog.com/hokkaido/A0101/A010103/1073601/)
+
+![Screenshot from 2024-04-12 20-47-32](https://github.com/kaz-oji/craftbeerlist/assets/1579607/730c4cd7-b466-44e4-bce2-27fc7b48a856)
+
 ### 営業時間
 * 15:00〜22:00
 * 12:00〜20:00(日曜)
