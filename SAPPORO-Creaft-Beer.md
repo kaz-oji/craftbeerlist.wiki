@@ -15,3 +15,8 @@
 ## [月と太陽　本店](https://moonsunbrewing.jp/honten-info/)
 ### 営業時間
 * 平日17:00 ～23:00（L.O.22:00）
+
+## [TRANS BREWING BEER STAND](https://s.tabelog.com/hokkaido/A0101/A010103/1073601/)
+### 営業時間
+* 15:00〜22:00
+* 12:00〜20:00(日曜)
