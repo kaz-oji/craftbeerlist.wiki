@@ -1,6 +1,9 @@
 # 札幌駅周辺の Craftbeer
 
 ## [HOP KOTAN](http://hopkotan.com/taproom/)
+
+![kotan](https://github.com/kaz-oji/craftbeerlist/assets/1579607/614982d1-ef31-410e-9064-5e247a0c3222)
+
 ### 営業時間
 * 月 ー 金 17:00-23:00
 * 土・日・祝 12:00-23:00
