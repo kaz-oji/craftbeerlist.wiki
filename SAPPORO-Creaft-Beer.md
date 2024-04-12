@@ -19,6 +19,10 @@
 * 【祝　日】15:00～22:00　※日・祝前日は23:30迄営業
 
 ## [月と太陽　本店](https://moonsunbrewing.jp/honten-info/)
+
+![Screenshot from 2024-04-12 20-44-18](https://github.com/kaz-oji/craftbeerlist/assets/1579607/cf199627-390c-4369-be0d-6507c9a81372)
+
+
 ### 営業時間
 * 平日17:00 ～23:00（L.O.22:00）
 
