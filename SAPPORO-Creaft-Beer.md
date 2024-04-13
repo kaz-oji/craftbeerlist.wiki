@@ -1,6 +1,6 @@
 # 札幌駅周辺の Craftbeer
 
-* [札幌クラフトビール マップ](https://maps.app.goo.gl/m3JmfNodEfW1mJU17?)
+* [札幌クラフトビール マップ](https://maps.app.goo.gl/m3JmfNodEfW1mJU17?g_st=i)
 
 ## [HOP KOTAN](http://hopkotan.com/taproom/)
 
