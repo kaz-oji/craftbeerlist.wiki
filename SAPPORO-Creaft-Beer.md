@@ -19,6 +19,7 @@
 * 【日曜日】15:00～22:00　※祝前日は23:30迄営業
 * 【祝　日】15:00～22:00　※日・祝前日は23:30迄営業
 * [地図](https://maps.app.goo.gl/dUrWJJiu4xgkYeyy6?g_st=ic)
+
 ## [月と太陽　本店](https://moonsunbrewing.jp/honten-info/)
 
 ![Screenshot from 2024-04-12 20-44-18](https://github.com/kaz-oji/craftbeerlist/assets/1579607/cf199627-390c-4369-be0d-6507c9a81372)
@@ -26,6 +27,7 @@
 
 ### 営業時間
 * 平日17:00 ～23:00（L.O.22:00）
+* [地図](https://maps.app.goo.gl/Z2D9sZNedyHv6P6i8?g_st=ic)
 
 ## [TRANS BREWING BEER STAND](https://s.tabelog.com/hokkaido/A0101/A010103/1073601/)
 
@@ -34,7 +36,6 @@
 ### 営業時間
 * 15:00〜22:00
 * 12:00〜20:00(日曜)
-
 * [地図](https://maps.app.goo.gl/cuh7S9mwB396h6Xc9?g_st=ic)
 
 ## [Streetlight Brewing](https://shop.streetlight.jp/)
@@ -44,3 +45,4 @@
 ### 営業時間
 * 月〜金　15:00〜21:00
 * 土日祝　12:00〜20:00
+* [地図](https://maps.app.goo.gl/ju9hZoT9Z8vCttWn7?g_st=ic)
