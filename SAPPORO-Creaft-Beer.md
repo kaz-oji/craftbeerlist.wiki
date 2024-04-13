@@ -7,6 +7,7 @@
 ### 営業時間
 * 月 ー 金 17:00-23:00
 * 土・日・祝 12:00-23:00
+* [地図](https://maps.app.goo.gl/pNgSkqLz1bqhoeSm8?g_st=ic)
 
 ## [Beer Bar NORTH ISLAND](https://northislandbeer.jp/beeabar/)
 
