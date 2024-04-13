@@ -34,6 +34,8 @@
 * 15:00〜22:00
 * 12:00〜20:00(日曜)
 
+* [地図](https://maps.app.goo.gl/cuh7S9mwB396h6Xc9?g_st=ic)
+
 ## [Streetlight Brewing](https://shop.streetlight.jp/)
 
 ![Streetlight](https://shop.streetlight.jp/cdn/shop/files/streetlight_02_1800.jpg)
