@@ -2,7 +2,8 @@
 
 ## [RODEO DOG BEER STAND](https://rodeodogbeerstand.com/)
 
-![](https://tabelog.com/kanagawa/A1409/A140901/14079675/dtlphotolst/4/smp2/#)
+![](https://tblg.k-img.com/restaurant/images/Rvw/248311/640x640_rect_19bc1b40d88a3e8b3703b972f5fcc78c.jpg)
+![](https://tblg.k-img.com/restaurant/images/Rvw/145289/640x640_rect_145289831.jpg)
 
 ### タップルーム情報
 
