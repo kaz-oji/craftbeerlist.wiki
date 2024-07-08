@@ -19,3 +19,13 @@
 
 * 営業時間: 11:30-14:00/16:30-22:00
 * [地図](https://www.google.com/maps/place/Garapago+Racing+Kaisei+Handmade+Beer+-%E3%82%AC%E3%83%A9%E3%83%91%E3%82%B4%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%B3%E3%82%B0-/@35.3254809,139.1223444,15z/data=!4m6!3m5!1s0x6019a73c9f757bcd:0x8f7ea1d240c18fcc!8m2!3d35.3245286!4d139.1313751!16s%2Fg%2F11f5hkxvz7?entry=ttu)
+
+## [小田原ガレージブリューイング](https://og-brew.com/)
+
+![](https://tblg.k-img.com/restaurant/images/Rvw/248311/640x640_rect_a79bf1381a16eddbacc0de1880fcfd91.jpg)
+![](https://tblg.k-img.com/restaurant/images/Rvw/248311/640x640_rect_d494274d49ebafe5a0d78e711d87f717.jpg)
+
+### タップルーム情報
+
+* 営業時間: 12:00-21:00
+* [地図](https://maps.app.goo.gl/7pkuGsZ1MjJY1FoFA)
