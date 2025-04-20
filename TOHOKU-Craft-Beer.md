@@ -29,6 +29,14 @@
 * **日/Sun：12:00-21:00（L.O 20:30）**
 * [地図](https://maps.app.goo.gl/Gj1q7MA5xH9noJJa6)
 
+### [道の駅 遠野 風の丘](https://kazenooka.tonofurusato.jp/)
+
+![image](https://github.com/user-attachments/assets/addc8f12-ed60-419e-a30b-4ddec8c68988)
+
+![image](https://github.com/user-attachments/assets/ea50ebf6-f3d6-4da3-83ae-538be7067664)
+
+* [地図](https://maps.app.goo.gl/TdkFh3mU9ECgy6ir8)
+
 ## 宮城県
 
 * [宮城県クラフトビールマップ](https://maps.app.goo.gl/eWWcHwBUq4EB48Rg8)
