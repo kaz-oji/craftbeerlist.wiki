@@ -8,13 +8,20 @@
 
 ![菜園マイクロブルワリー](https://github.com/user-attachments/assets/8a1b6f8f-2cd2-48b2-9f37-b7d91a03e0ae)
 
+#### 所在地
+
+〒020-0024 [盛岡市菜園一丁目5-10 グリムハウス1F](https://saien-microbrewery.com/map/)  
+TEL: 019-606-0171
+* [地図](https://maps.app.goo.gl/sTuCgSUTuCjs6zzm6)
+
 #### 営業時間
 
 * 《平日》17:00～24:00  
 * **《土》15:00～24:00**   
 * 《日･祝》15:00～23:00  
 * ※連休の際は最終日が23時まで  
-* [地図](https://maps.app.goo.gl/sTuCgSUTuCjs6zzm6)
+
+-----
 
 ### [ビアベースベアレン盛岡駅前](https://www.baerenbier.co.jp/beer-base-baeren-moriokaekimae/)
 
@@ -37,6 +44,9 @@ TEL＆FAX：019-601-7110
 * 日・祝 15:00〜23:00
 * ※連休の際は最終日が23時まで
 
+
+---
+
 ### [遠野醸造TAPROOM](https://tonobrewing.com/taproom/)
 
 ![遠野醸造TAPROOM](https://github.com/user-attachments/assets/4efd306a-6aa0-4ada-86a0-d6e454c6b402)
@@ -50,7 +60,7 @@ TEL＆FAX：019-601-7110
 * **日/Sun：12:00-21:00（L.O 20:30）**
 * [地図](https://maps.app.goo.gl/Gj1q7MA5xH9noJJa6)
 
-
+---
 
 ### [道の駅 遠野 風の丘](https://kazenooka.tonofurusato.jp/)
 
@@ -59,6 +69,8 @@ TEL＆FAX：019-601-7110
 ![image](https://github.com/user-attachments/assets/ea50ebf6-f3d6-4da3-83ae-538be7067664)
 
 * [地図](https://maps.app.goo.gl/TdkFh3mU9ECgy6ir8)
+
+---
 
 ## 宮城県
 
