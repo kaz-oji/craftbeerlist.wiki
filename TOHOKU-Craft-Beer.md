@@ -131,7 +131,10 @@ TEL＆FAX：019-601-7110
 
 ### [GREAT DANE BREWING](https://greatdanebrewing.jp/)
 
-![image](https://github.com/user-attachments/assets/9dad7a49-7f9a-4792-bfbb-327a5b3bdea3)
+![GRATE_DANE_BREWING](https://github.com/user-attachments/assets/93b0b4ef-7230-422d-bbfe-de9304701948)
+
+![image](https://github.com/user-attachments/assets/9989762f-6868-45eb-a308-9a78c9a5cd53)
+
 
 #### 所在地
 
