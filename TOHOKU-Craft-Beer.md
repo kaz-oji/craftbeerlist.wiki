@@ -109,3 +109,22 @@ TEL＆FAX：019-601-7110
 
 * 土: 10:30-20:00
 * 日: 10:30-18:00
+
+---
+
+### [BLACK TIDE BREWING - SENDAI](https://www.instagram.com/btb.sendai/)
+
+![image](https://github.com/user-attachments/assets/daea5d4c-1299-4d9d-ac28-d8ac9e41ba9c)
+
+#### 所在地
+
+〒980-0803 宮城県仙台市青葉区国分町１丁目６−５
+* [地図](https://maps.app.goo.gl/1F5JbzkZ6mUQB7Lk9)
+
+#### 営業時間
+
+* 平日　16:00~24:00
+* 土・祝　14:00~24:00
+* 日　14:00~23:00
+
+
