@@ -16,6 +16,27 @@
 * ※連休の際は最終日が23時まで  
 * [地図](https://maps.app.goo.gl/sTuCgSUTuCjs6zzm6)
 
+### [ビアベースベアレン盛岡駅前](https://www.baerenbier.co.jp/beer-base-baeren-moriokaekimae/)
+
+![image](https://github.com/user-attachments/assets/7403b956-ac7c-4534-be72-7cf44cb82809)
+
+#### 所在地
+
+〒020-0034  
+盛岡市盛岡駅前通8-11  
+盛岡駅前ビル地下1階  
+TEL＆FAX：019-601-7110  
+
+* [地図](https://maps.app.goo.gl/p9SZwXQnB1Jvys4t8)
+
+
+#### 営業時間
+
+* 平日 17:00～24:00
+* 土 15:00〜24:00
+* 日・祝 15:00〜23:00
+* ※連休の際は最終日が23時まで
+
 ### [遠野醸造TAPROOM](https://tonobrewing.com/taproom/)
 
 ![遠野醸造TAPROOM](https://github.com/user-attachments/assets/4efd306a-6aa0-4ada-86a0-d6e454c6b402)
@@ -28,6 +49,8 @@
 * 土・祝/Sat. & National Holiday：12:00-22:00（L.O 21:30）
 * **日/Sun：12:00-21:00（L.O 20:30）**
 * [地図](https://maps.app.goo.gl/Gj1q7MA5xH9noJJa6)
+
+
 
 ### [道の駅 遠野 風の丘](https://kazenooka.tonofurusato.jp/)
 
