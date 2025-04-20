@@ -72,6 +72,22 @@ TEL＆FAX：019-601-7110
 
 ---
 
+### [陸前高田マイクロブルワリー](https://rikuzentakatabrewery.stores.jp/)
+
+![陸前高田マイクロブルワリー](https://github.com/user-attachments/assets/1077458b-1eab-4945-b119-b2b31fc132b9)
+
+#### 所在地
+
+岩手県陸前高田市気仙町74-1
+
+* [地図](https://maps.app.goo.gl/fhFG7ryJBUdiD7mD7)
+
+#### 営業時間
+
+月水木金土日: 11:00-21:00
+
+---
+
 ## 宮城県
 
 * [宮城県クラフトビールマップ](https://maps.app.goo.gl/eWWcHwBUq4EB48Rg8)
