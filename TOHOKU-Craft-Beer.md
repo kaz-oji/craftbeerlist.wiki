@@ -127,4 +127,27 @@ TEL＆FAX：019-601-7110
 * 土・祝　14:00~24:00
 * 日　14:00~23:00
 
+---
+
+### [GREAT DANE BREWING](https://greatdanebrewing.jp/)
+
+![image](https://github.com/user-attachments/assets/9dad7a49-7f9a-4792-bfbb-327a5b3bdea3)
+
+#### 所在地
+
+〒982-0241 宮城県仙台市太白区秋保町湯元字枇杷原5
+* [地図](https://maps.app.goo.gl/WHVh7vQbuqocdFwU6)
+
+* タケヤ交通の西部ライナーを使用
+  * グランドホテル前
+  * [時刻表](https://takeyakotsu.jp/seibu-liner/)
+
+![image](https://github.com/user-attachments/assets/865ae761-3013-4875-8236-912ac30a9236)
+
+
+#### 営業時間
+
+* ショップ 10:00-21:00
+* レストラン 11:00-21:00 (L.O. 20:30)
+* 定休日 不定休（最新情報はNEWS欄にてお知らせします）
 
