@@ -154,3 +154,12 @@ TEL＆FAX：019-601-7110
 * レストラン 11:00-21:00 (L.O. 20:30)
 * 定休日 不定休（最新情報はNEWS欄にてお知らせします）
 
+---
+
+### [BATSUJI BREWING](https://batsuji-brewing.com/)
+
+[CROSS B PLUS](https://cross-b-plus.com/) 内レストラン
+
+**4/2から2週間改装のため休業の情報あり**
+
+
