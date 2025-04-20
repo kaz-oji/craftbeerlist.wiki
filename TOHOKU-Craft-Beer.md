@@ -16,6 +16,18 @@
 * ※連休の際は最終日が23時まで  
 * [地図](https://maps.app.goo.gl/sTuCgSUTuCjs6zzm6)
 
+### [遠野醸造TAPROOM](https://tonobrewing.com/taproom/)
+
+![遠野醸造TAPROOM](https://github.com/user-attachments/assets/4efd306a-6aa0-4ada-86a0-d6e454c6b402)
+![遠野醸造TAPROOM_外観](https://github.com/user-attachments/assets/99cc03c2-2aae-4f9b-9110-31f50440397f)
+
+
+#### 営業時間
+
+* 月水木金/Mon.Wed.Thu.Fri：17:00-22:00（L.O 21:30）
+* 土・祝/Sat. & National Holiday：12:00-22:00（L.O 21:30）
+* **日/Sun：12:00-21:00（L.O 20:30）**
+* [地図](https://maps.app.goo.gl/Gj1q7MA5xH9noJJa6)
 
 ## 宮城県
 
