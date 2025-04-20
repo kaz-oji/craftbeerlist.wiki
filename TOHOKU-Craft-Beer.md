@@ -91,3 +91,21 @@ TEL＆FAX：019-601-7110
 ## 宮城県
 
 * [宮城県クラフトビールマップ](https://maps.app.goo.gl/eWWcHwBUq4EB48Rg8)
+
+### [ブラックタイドブリューイング](https://maps.app.goo.gl/ZKTNocbUHYv7dBYa7)
+
+![image](https://github.com/user-attachments/assets/8096b960-364c-449f-980a-8f376bccc04b)
+
+![image](https://github.com/user-attachments/assets/44c4789c-b0cd-46f0-b6d3-e918b924aa83)
+
+#### 所在地
+
+〒988-0017  
+宮城県気仙沼市南町3-2-5 拓（ヒラケル）内
+* [地図](https://maps.app.goo.gl/ZKTNocbUHYv7dBYa7)
+* [気仙沼 ないわん](https://naiwan.info/)
+
+#### 営業時間
+
+* 土: 10:30-20:00
+* 日: 10:30-18:00
