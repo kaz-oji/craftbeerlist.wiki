@@ -18,3 +18,22 @@ TEL: 080-7822-3814
 詳しくは[Instagram](https://www.instagram.com/hangout0708/)にてご確認ください
 
 ---
+
+## [横川BREWERY](https://yokogawanow.com/yokogawabrewery/)
+
+---
+
+## [Session's Brewery](https://www.sessions-brewery.com/)
+
+---
+
+## [広島北 BEER THE BASE.](https://hiroshimakita-beer.foodre.jp/)
+
+---
+
+## [HIROSHIMA NEIGHBORY BREWING](https://hnb.beer/)
+
+---
+
+## [KeMBY'S BREW PUB](https://www.kembysbrewpub.com/jp/)
+
