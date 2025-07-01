@@ -26,7 +26,7 @@ TEL: 080-7822-3814
 ![横川BREWERY](https://yokogawanow.com/wp-content/uploads/yokogawabrewery.jpg)
 
 ### 所在地
-https://www.instagram.com/yokogawabrewery/
+
 広島県広島市西区横川町３丁目４－１３ 横川BREWERY  
 TEL: 082-563-5033  
 [地図](https://maps.app.goo.gl/YfYih1HEXYGb3tZa7)
