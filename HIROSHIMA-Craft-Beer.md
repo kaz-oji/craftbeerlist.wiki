@@ -21,6 +21,22 @@ TEL: 080-7822-3814
 
 ## [横川BREWERY](https://yokogawanow.com/yokogawabrewery/)
 
+[Instagram](https://www.instagram.com/yokogawabrewery/)
+
+![横川BREWERY](https://yokogawanow.com/wp-content/uploads/yokogawabrewery.jpg)
+
+### 所在地
+https://www.instagram.com/yokogawabrewery/
+広島県広島市西区横川町３丁目４－１３ 横川BREWERY  
+TEL: 082-563-5033  
+[地図](https://maps.app.goo.gl/YfYih1HEXYGb3tZa7)
+
+### 営業時間
+
+水・木・金：16:00～20:00（L.O. 19:30）  
+土・日・祝日：13:00～20:00（L.O. 19:30）  
+定休日: 月・火
+
 ---
 
 ## [Session's Brewery](https://www.sessions-brewery.com/)
