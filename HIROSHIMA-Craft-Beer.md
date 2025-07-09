@@ -41,6 +41,18 @@ TEL: 082-563-5033
 
 ## [Session's Brewery](https://www.sessions-brewery.com/)
 
+![Session's Brewery](https://static.wixstatic.com/media/b81c8a_7fdee10e628d4edab2ab23acbb1b1546~mv2.jpg/v1/fill/w_1393,h_724,al_c,q_85,enc_avif,quality_auto/b81c8a_7fdee10e628d4edab2ab23acbb1b1546~mv2.jpg)
+
+### 所在地
+
+広島市中区十日市1丁目2-3  
+TEL:082-232-8855  
+[地図](https://maps.app.goo.gl/8rToqoxTAizPvJns5)
+
+### 営業時間
+
+13時〜
+
 ---
 
 ## [広島北 BEER THE BASE.](https://hiroshimakita-beer.foodre.jp/)
