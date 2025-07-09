@@ -57,6 +57,21 @@ TEL:082-232-8855
 
 ## [広島北 BEER THE BASE.](https://hiroshimakita-beer.foodre.jp/)
 
+![広島北 BEER THE BASE.](https://ximg.retty.me/crop/s900x600/q80/das/-/retty/img_ebisu/restaurant/100001718710/archive/3520974-67ad700ba02e0.jpg)
+
+### 所在地
+
+広島県広島市南区松原町２-６２ グランゲートヒロシマ 広島JPビルディング ２F  
+TEL:050-5462-7649  
+[地図](https://maps.app.goo.gl/zLpaP8c191eVEpvt7)
+
+### 営業時間
+
+[月〜金・祝前]  
+14:00 〜 23:00 L.O. 22:00  
+[日・土・祝]  
+12:00 〜 23:00 L.O. 22:00  
+
 ---
 
 ## [HIROSHIMA NEIGHBORY BREWING](https://hnb.beer/)
