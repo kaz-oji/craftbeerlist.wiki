@@ -88,3 +88,13 @@ JR「飯山駅」より、直通バス「[野沢温泉ライナー](https://noza
 野沢温泉バス停より徒歩4分  
 
 [地図](https://maps.app.goo.gl/DowZAZKu6cxQxrpP9)
+
+---
+
+## [Yama Bar](https://www.instagram.com/yamabarnozawa/)
+
+里武士の近くのビアレストラン。
+
+営業時間: 木曜日～月曜日 • 15時～21時
+
+[地図](https://maps.app.goo.gl/5TvsRmABBKPxCCzn9)
