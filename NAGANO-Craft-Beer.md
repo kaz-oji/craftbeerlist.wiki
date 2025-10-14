@@ -67,3 +67,24 @@ Open:11:30〜14:00(L.O.13:40)・15:00～20:00(L.O.19:40)
 JR大糸線穂高駅から徒歩30秒  
 
 [地図](https://maps.app.goo.gl/o65sTeLMpimBQ9QJ8)
+
+---
+
+## [里武士](http://libushi.com/)
+
+![](http://libushi.com/wp-content/themes/libushi/img/beer_3000_2143-optimized.jpg)
+
+営業時間
+金曜 15:00 - 23:00  
+土曜 15:00 - 23:00  
+日曜 15:00 - 23:00  
+
+アクセス
+〒389-2502  
+長野県下高井郡野沢温泉村豊郷9347  
+
+公共交通機関でのアクセス  
+JR「飯山駅」より、直通バス「[野沢温泉ライナー](https://nozawaonsen.info/nozawa-onsen-liner/)」で 野沢温泉まで25分。  
+野沢温泉バス停より徒歩4分  
+
+[地図](https://maps.app.goo.gl/DowZAZKu6cxQxrpP9)
