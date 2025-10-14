@@ -18,6 +18,8 @@ Closed:Tuesday
 松本市中央3-4-21（中町通り※）  
 tel. 0263-31-0081  
 
+[地図](https://maps.app.goo.gl/6CdfeoPq3km33e52A)
+
 ### 本町店
 
 ![](https://matsu-brew.com/wp-content/uploads/2022/06/img_slider-b1.jpg)
@@ -31,6 +33,8 @@ Open:11:30〜20:00 Closed:Wednesday
 松本市中央2-20-2（信毎メディアガーデン3F）  
 tel. 0263-88-1560  
 
+[地図](https://maps.app.goo.gl/RKPiCvCWtYoxcBvL6)
+
 ### タップルーム松本駅前店
 
 Open:11:30〜14:00(L.O.13:40)・15:00～20:00(L.O.19:40)  
@@ -39,3 +43,27 @@ Open:11:30〜14:00(L.O.13:40)・15:00～20:00(L.O.19:40)
 長野県松本市深志1-1-1  
 ステーションビルMIDORIヴェルデ  
 松本駅前交番北隣  
+
+[地図](https://maps.app.goo.gl/qJqRiGA2ctfNLryA9)
+
+---
+
+## [安曇野ブルワリー](https://azumino-brewery.com/)
+
+![](https://azumino-brewery.com/wp-content/themes/haori-azuminobrewery/images/brewpub__pict__06.jpg)
+![](https://azumino-brewery.com/wp-content/themes/haori-azuminobrewery/images/brewpub__pict__07.jpg)
+
+営業時間
+* ランチ 11:30〜14:00 L.O 13:30
+* ディナー 17:00〜22:00 L.O 21:30
+* テイクアウト窓口は11:30〜21:00
+* 定休日: 月・火曜日
+
+* 電話番号: 0263-88-2947
+
+所在地  
+〒399-8303  
+長野県安曇野市穂高5950-1  
+JR大糸線穂高駅から徒歩30秒  
+
+[地図](https://maps.app.goo.gl/o65sTeLMpimBQ9QJ8)
