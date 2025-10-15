@@ -130,3 +130,21 @@ JR「飯山駅」より、直通バス「[野沢温泉ライナー](https://noza
 定休日 火・水
 
 [地図](https://maps.app.goo.gl/U7mbfYEbjbhgeS8C9)
+
+---
+
+## [Mallika Brewing](https://mallikabrewing.com/)
+
+![](https://mallikabrewing.com/wp-content/uploads/2023/09/%E5%86%85%E8%A6%B3%E5%86%99%E7%9C%9F-1536x1025.jpg)
+
+営業時間  
+🕔火:17～22時⁡  
+🕑水～土:14～22時   ⁡
+🕛日:12～20時 ⁡ 
+⁡🌙月曜定休  
+
+アクセス  
+📬380-0841 長野市大門町72−5  
+☎026-217-2585  
+
+[地図](https://maps.app.goo.gl/tAY8UDgj8cmZeHjM6)
