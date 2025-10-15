@@ -103,7 +103,7 @@ JR「飯山駅」より、直通バス「[野沢温泉ライナー](https://noza
 
 ## [長野みなみ風ビール](https://nagano-minamikaze-beer.jp/)
 
-<img width="2100" height="1416" alt="nagano_minamikaze_beer" src="https://github.com/user-attachments/assets/a6d4cef4-b3f5-4c8d-a160-20085da4cd13" />
+![nagano_minamikaze_beer](https://github.com/user-attachments/assets/fbb5aa64-1f92-49e0-ab5d-edb55331fe08)
 
 
 
