@@ -122,6 +122,8 @@ JR「飯山駅」より、直通バス「[野沢温泉ライナー](https://noza
 ## [山の間ブルワリー&クラフトビアパブ](https://www.instagram.com/yamanoma_brewery_craftbeer_pub)
 
 ![nagano_yamanoma_brewery](https://github.com/user-attachments/assets/0c8ac3d1-9bc8-45d3-a620-b187d6ce8a58)
+![nagano_yamanoma_brewery_tap](https://github.com/user-attachments/assets/3b75420e-b313-4f0f-a48b-a49799778e67)
+
 
 営業時間  
 15:00~21:00  
