@@ -98,3 +98,21 @@ JR「飯山駅」より、直通バス「[野沢温泉ライナー](https://noza
 営業時間: 木曜日～月曜日 • 15時～21時
 
 [地図](https://maps.app.goo.gl/5TvsRmABBKPxCCzn9)
+
+---
+
+## [長野みなみ風ビール](https://nagano-minamikaze-beer.jp/)
+
+<img width="2100" height="1416" alt="nagano_minamikaze_beer" src="https://github.com/user-attachments/assets/a6d4cef4-b3f5-4c8d-a160-20085da4cd13" />
+
+
+
+営業時間  
+16:00～23:00　　
+土日祝日は13:00からOpen！  
+定休日  火曜日/水曜日  
+
+アクセス  
+長野県長野市大字南長野新田町1458メゾンフォンテーヌ101  
+026-217-5885  
+[地図](https://maps.app.goo.gl/bK9wtfWU4D7SPhbp7)
