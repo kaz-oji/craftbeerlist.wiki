@@ -148,3 +148,22 @@ JR「飯山駅」より、直通バス「[野沢温泉ライナー](https://noza
 ☎026-217-2585  
 
 [地図](https://maps.app.goo.gl/tAY8UDgj8cmZeHjM6)
+
+---
+
+## [NAGANO BREWERY](https://nagano-brewery.com/)
+
+![](https://cdn.peraichi.com/userData/64143d94-434f-4ca2-8dd4-74c637d106d0/img/a7cce100-eab4-013d-f35f-0a58a9feac02/IMG_8850.JPG)
+![](https://cdn.peraichi.com/userData/64143d94-434f-4ca2-8dd4-74c637d106d0/img/67ae8034292f7/original.png)
+
+営業時間  
+土曜日、12時00分～20時00分  
+日曜日、12時00分～18時00分  
+
+アクセス  
+〒380-0867  
+長野市大字長野往生地1341-3  
+
+「善光寺」より、徒歩で約8分  
+長野電鉄「善光寺下駅」より、徒歩で約17分  
+[地図](https://maps.app.goo.gl/vzoMHcukZAjWk3f17)
