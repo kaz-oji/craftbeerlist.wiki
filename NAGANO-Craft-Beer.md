@@ -116,3 +116,15 @@ JR「飯山駅」より、直通バス「[野沢温泉ライナー](https://noza
 長野県長野市大字南長野新田町1458メゾンフォンテーヌ101  
 026-217-5885  
 [地図](https://maps.app.goo.gl/bK9wtfWU4D7SPhbp7)
+
+---
+
+## [山の間ブルワリー&クラフトビアパブ](https://www.instagram.com/yamanoma_brewery_craftbeer_pub)
+
+![nagano_yamanoma_brewery](https://github.com/user-attachments/assets/0c8ac3d1-9bc8-45d3-a620-b187d6ce8a58)
+
+営業時間  
+15:00~21:00  
+定休日 火・水
+
+[地図](https://maps.app.goo.gl/U7mbfYEbjbhgeS8C9)
