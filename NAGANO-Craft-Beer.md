@@ -48,6 +48,24 @@ Open:11:30〜14:00(L.O.13:40)・15:00～20:00(L.O.19:40)
 
 ---
 
+## [BACCAブルーイング](https://bacca.work/)
+
+![](https://bacca.work/image/main_5.jpg)
+![](https://bacca.work/image/main_2.jpg)
+
+営業時間  
+月火　定休日  
+水木金　17:00 - 22:00 (L.O. 21:30)  
+土　　　12:00 - 22:00 (L.O. 21:30)  
+日　　　12:00 - 20:00 (L.O. 19:30)  
+電話: 0263(30)8230
+
+直前に電話すれば席確保できる
+
+[地図](https://maps.app.goo.gl/5ck7oV4K5AatomNLA)
+
+---
+
 ## [安曇野ブルワリー](https://azumino-brewery.com/)
 
 ![](https://azumino-brewery.com/wp-content/themes/haori-azuminobrewery/images/brewpub__pict__06.jpg)
