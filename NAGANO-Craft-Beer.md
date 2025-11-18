@@ -1,10 +1,11 @@
 # 長野の Craft Beer
 
-## [松本ブルワリー](https://matsu-brew.com/)
+## 松本
+### [松本ブルワリー](https://matsu-brew.com/)
 
 ![松本ブルワリー](https://matsu-brew.com/wp-content/uploads/2022/06/bg_goods.jpg)
 
-### 中町店（本社併設）
+#### 中町店（本社併設）
 
 ![](https://matsu-brew.com/wp-content/uploads/2022/06/img_slider-a1.jpg)
 ![](https://matsu-brew.com/wp-content/uploads/2022/06/img_slider-a3.jpg)
@@ -20,7 +21,7 @@ tel. 0263-31-0081
 
 [地図](https://maps.app.goo.gl/6CdfeoPq3km33e52A)
 
-### 本町店
+#### 本町店
 
 ![](https://matsu-brew.com/wp-content/uploads/2022/06/img_slider-b1.jpg)
 ![](https://matsu-brew.com/wp-content/uploads/2022/06/img_slider-b3.jpg)
@@ -35,7 +36,7 @@ tel. 0263-88-1560
 
 [地図](https://maps.app.goo.gl/RKPiCvCWtYoxcBvL6)
 
-### タップルーム松本駅前店
+#### タップルーム松本駅前店
 
 Open:11:30〜14:00(L.O.13:40)・15:00～20:00(L.O.19:40)  
 
@@ -48,7 +49,7 @@ Open:11:30〜14:00(L.O.13:40)・15:00～20:00(L.O.19:40)
 
 ---
 
-## [BACCAブルーイング](https://bacca.work/)
+### [BACCAブルーイング](https://bacca.work/)
 
 ![](https://bacca.work/image/main_5.jpg)
 ![](https://bacca.work/image/main_2.jpg)
@@ -66,7 +67,7 @@ Open:11:30〜14:00(L.O.13:40)・15:00～20:00(L.O.19:40)
 
 ---
 
-## [安曇野ブルワリー](https://azumino-brewery.com/)
+### [安曇野ブルワリー](https://azumino-brewery.com/)
 
 ![](https://azumino-brewery.com/wp-content/themes/haori-azuminobrewery/images/brewpub__pict__06.jpg)
 ![](https://azumino-brewery.com/wp-content/themes/haori-azuminobrewery/images/brewpub__pict__07.jpg)
@@ -88,7 +89,9 @@ JR大糸線穂高駅から徒歩30秒
 
 ---
 
-## [里武士](http://libushi.com/)
+## 野沢温泉
+
+### [里武士](http://libushi.com/)
 
 ![](http://libushi.com/wp-content/themes/libushi/img/beer_3000_2143-optimized.jpg)
 
@@ -109,7 +112,7 @@ JR「飯山駅」より、直通バス「[野沢温泉ライナー](https://noza
 
 ---
 
-## [Yama Bar](https://www.instagram.com/yamabarnozawa/)
+### [Yama Bar](https://www.instagram.com/yamabarnozawa/)
 
 里武士の近くのビアレストラン。
 
@@ -119,7 +122,9 @@ JR「飯山駅」より、直通バス「[野沢温泉ライナー](https://noza
 
 ---
 
-## [長野みなみ風ビール](https://nagano-minamikaze-beer.jp/)
+## 長野市
+
+### [長野みなみ風ビール](https://nagano-minamikaze-beer.jp/)
 
 ![nagano_minamikaze_beer](https://github.com/user-attachments/assets/fbb5aa64-1f92-49e0-ab5d-edb55331fe08)
 
@@ -137,7 +142,7 @@ JR「飯山駅」より、直通バス「[野沢温泉ライナー](https://noza
 
 ---
 
-## [山の間ブルワリー&クラフトビアパブ](https://www.instagram.com/yamanoma_brewery_craftbeer_pub)
+### [山の間ブルワリー&クラフトビアパブ](https://www.instagram.com/yamanoma_brewery_craftbeer_pub)
 
 ![nagano_yamanoma_brewery](https://github.com/user-attachments/assets/0c8ac3d1-9bc8-45d3-a620-b187d6ce8a58)
 ![nagano_yamanoma_brewery_tap](https://github.com/user-attachments/assets/3b75420e-b313-4f0f-a48b-a49799778e67)
@@ -151,7 +156,7 @@ JR「飯山駅」より、直通バス「[野沢温泉ライナー](https://noza
 
 ---
 
-## [Mallika Brewing](https://mallikabrewing.com/)
+### [Mallika Brewing](https://mallikabrewing.com/)
 
 ![](https://mallikabrewing.com/wp-content/uploads/2023/09/%E5%86%85%E8%A6%B3%E5%86%99%E7%9C%9F-1536x1025.jpg)
 
@@ -169,7 +174,7 @@ JR「飯山駅」より、直通バス「[野沢温泉ライナー](https://noza
 
 ---
 
-## [NAGANO BREWERY](https://nagano-brewery.com/)
+### [NAGANO BREWERY](https://nagano-brewery.com/)
 
 ![](https://cdn.peraichi.com/userData/64143d94-434f-4ca2-8dd4-74c637d106d0/img/a7cce100-eab4-013d-f35f-0a58a9feac02/IMG_8850.JPG)
 ![](https://cdn.peraichi.com/userData/64143d94-434f-4ca2-8dd4-74c637d106d0/img/67ae8034292f7/original.png)
