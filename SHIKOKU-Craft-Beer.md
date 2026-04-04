@@ -63,6 +63,16 @@ TEL: 0878053875
 
 ---
 
+## [GOGOSHIMA BEER FARM](https://gogoshimabeerfarm.com/)
+
+### 所在地
+
+[愛媛県松山市由良町803-1](https://maps.app.goo.gl/u3HNnRwiKVJqfnN8A)
+
+### 営業時間
+
+---
+
 ## 
 ### 所在地
 ### 営業時間
