@@ -18,4 +18,20 @@ TEL: 0878053875
 
 ---
 
+## [OHLOY](https://ohloybrewing.com/)
+
+![OHLOY](https://cdn.shopify.com/s/files/1/0691/0607/3903/files/LINE_ALBUM_2023.9.16_230916_5_480x480.jpg)
+
+### 所在地
+
+[〒760-0034 香川県高松市内町3-4 YAMA BLDⅡ 1F](https://www.google.com/maps?cid=14707481164891139129&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYASAA&hl=ja&gl=JP&source=embed)
+
+
+### 営業時間
+
+* 土曜日: 12:00-22:00
+* 他: 14:00-22:00
+
+---
+
 # 愛媛県のクラフトビール
