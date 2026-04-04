@@ -48,3 +48,21 @@ TEL: 0878053875
 ---
 
 # 愛媛県のクラフトビール
+
+## [GROUNDTAP BREWERY](https://groundtap-brewery.com/)
+
+![GROUNDTAP](https://storage.googleapis.com/studio-design-asset-files/projects/BRO3VmbjWD/s-142x150_a851c73d-81bb-4019-a775-afcacb0e24b5.svg)
+
+### 所在地
+
+[愛媛県西条市大町1509-4](https://maps.app.goo.gl/GG4VX9xwA7zcWC5N8)
+
+### 営業時間
+
+* 5/2 13:00-19:30
+
+---
+
+## 
+### 所在地
+### 営業時間
